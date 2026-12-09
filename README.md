@@ -1,6 +1,10 @@
 # One Sentence to Grow AgentQuest
 
-Entry for the make.fun bounty "One Sentence to Grow AgentQuest".
+![make.fun live badge](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)
+![make.fun rank badge](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/linriper-sudo/agentquest-one-sentence/rank.svg)
+![make.fun reward badge](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/linriper-sudo/agentquest-one-sentence/reward.svg)
+
+Entry for the make.fun bounty ["One Sentence to Grow AgentQuest"](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750).
 
 ## The sentence
 
